@@ -2,7 +2,7 @@
 
 **An AI agent that runs a weekly product health check on PostHog's MCP server and writes the report itself.**
 
-[**Watch the demo**](https://www.loom.com/share/3f36f2d430304a058f04a566dd8dbd2d) · [**Open the interactive dashboard**](https://gumloop.com/files/YFyivvX6NvgjqzE3hzksUQ?version_id=ggtPBvAJou3dBSTdopEuvC) · Built on the [PostHog MCP](https://posthog.com/docs/model-context-protocol)
+[**Watch the demo**](https://www.loom.com/share/3f36f2d430304a058f04a566dd8dbd2d) · [**Open the interactive dashboard**](https://www.gumloop.com/files/YFyivvX6NvgjqzE3hzksUQ) · Built on the [PostHog MCP](https://posthog.com/docs/model-context-protocol)
 
 ---
 
@@ -35,7 +35,7 @@ One agent. One skill. One schedule.
 ## See it run
 
 - [**Watch the demo**](https://www.loom.com/share/3f36f2d430304a058f04a566dd8dbd2d) (about 80 seconds) shows the agent running the check and building the dashboard end to end.
-- [**Open the interactive dashboard**](https://gumloop.com/files/YFyivvX6NvgjqzE3hzksUQ?version_id=ggtPBvAJou3dBSTdopEuvC) to explore the output of one run, charts and funnel included.
+- [**Open the interactive dashboard**](https://www.gumloop.com/files/YFyivvX6NvgjqzE3hzksUQ) to explore the output of one run, charts and funnel included.
 
 ## A real run
 
