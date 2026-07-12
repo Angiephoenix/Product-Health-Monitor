@@ -6,6 +6,24 @@
 
 ---
 
+## Repository contents
+
+- [`product-health-monitor-config.md`](product-health-monitor-config.md): the complete build spec. Architecture, MCP connection, agent settings, design decisions from live runs, the read-only governance rule, and the scheduled trigger.
+- [`prompts/agent-instructions.md`](prompts/agent-instructions.md): the agent's Instructions field, verbatim. Behavior, triage framework, thresholds.
+- [`prompts/skill-product-health-report.md`](prompts/skill-product-health-report.md): the full skill, verbatim. Every query and every step of the procedure.
+- [`examples/`](examples/): screenshots from a live run against a seeded demo project.
+
+### Sample output
+
+| | |
+| --- | --- |
+| ![Dashboard overview](examples/dashboard-overview.png) | ![Trends and channels](examples/trends-and-channels.png) |
+| ![Conversion funnel](examples/conversion-funnel.png) | ![Error triage](examples/error-triage.png) |
+
+The run shown: the agent detected a channel-specific acquisition break (one channel down 94 percent while others held), separated it from a live checkout bug, triaged three errors into RESOLVE, SUPPRESS, and ROUTE with stack-trace-grounded reasons, and closed with three priority actions. Data is seeded demo data.
+
+---
+
 > A dashboard tells you what you knew to ask. An MCP server gets at what you didn't.
 
 ## The idea
